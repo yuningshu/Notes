@@ -1,0 +1,1 @@
+These are my notes for some statistics courses at UChicago. Important definitions, theorems, etc. are included. Many proofs of results are not included. Claude helped a lot in transforming my hand-written notes to LaTeX.
